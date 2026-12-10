@@ -129,8 +129,18 @@ A full stack Netflix-style streaming app with an admin approval system.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parmarjanak9714&show_icons=true&theme=radical" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parmarjanak9714&layout=compact&theme=radical" height="170" />
+  <img src="https://img.shields.io/github/followers/parmarjanak9714?label=Followers&style=for-the-badge&logo=github&color=181717" />
+  <img src="https://img.shields.io/badge/Projects-7%2B-00A8E8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Internship-6%20Months-46E3B7?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=parmarjanak9714&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=parmarjanak9714&theme=radical&hide_border=true" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/00A8E8/parmarjanak9714" alt="Contribution graph" width="90%" />
 </p>
 
 ---
